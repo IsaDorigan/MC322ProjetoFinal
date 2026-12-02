@@ -132,11 +132,11 @@ public class TelaPrincipal {
 
     // Padrão Strategy: ordenação das atividades
         ComboBox<String> comboOrdenacao = new ComboBox<>();
-        comboOrdenacao.getItems().addAll("Data", "Prioridade", "Categoria");
-        comboOrdenacao.setValue("Data");
+        comboOrdenacao.getItems().addAll("Horário", "Prioridade", "Categoria");
+        comboOrdenacao.setValue("Horário");
         comboOrdenacao.setOnAction(e -> {
             switch (comboOrdenacao.getValue()) {
-                case "Data":
+                case "Horário":
                     gerenciador.setEstrategiaOrdenacao(new OrdenacaoPorData());
                     break;
                 case "Prioridade":
